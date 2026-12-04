@@ -1,0 +1,108 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AI 日报 · 2026-12-04</title><style>
+:root{--bg-primary:#f6f7fb;--bg-secondary:#fff;--bg-tertiary:#eef0f5;--text-primary:#1f2430;--text-secondary:#6b7280;--border:#e2e5ee;--brand:#4f46e5;--brand-600:#4338ca;--c0:#6366f1;--c1:#0ea5e9;--c2:#10b981;--c3:#f59e0b;--c4:#ec4899;--shadow:0 1px 2px rgba(16,24,40,.06),0 8px 24px rgba(16,24,40,.06);--shadow-lg:0 12px 32px rgba(16,24,40,.1);--radius:16px;--radius-sm:12px}
+[data-theme=dark]{--bg-primary:#0b0d12;--bg-secondary:#151820;--bg-tertiary:#1c1f2a;--text-primary:#f0f2f8;--text-secondary:#9aa3b2;--border:#252a38;--brand:#6366f1;--brand-600:#818cf8;--shadow:0 1px 2px rgba(0,0,0,.4),0 8px 24px rgba(0,0,0,.35);--shadow-lg:0 12px 32px rgba(0,0,0,.45)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg-primary:#0b0d12;--bg-secondary:#151820;--bg-tertiary:#1c1f2a;--text-primary:#f0f2f8;--text-secondary:#9aa3b2;--border:#252a38;--brand:#6366f1;--brand-600:#818cf8;--shadow:0 1px 2px rgba(0,0,0,.4),0 8px 24px rgba(0,0,0,.35);--shadow-lg:0 12px 32px rgba(0,0,0,.45)}}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei","Segoe UI",sans-serif;background:var(--bg-primary);color:var(--text-primary);line-height:1.6;transition:background .3s,color .3s}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+.topnav{position:sticky;top:0;z-index:50;backdrop-filter:saturate(180%) blur(12px);background:color-mix(in srgb,var(--bg-primary) 86%,transparent);border-bottom:1px solid var(--border)}
+.topnav .row{max-width:1120px;margin:0 auto;padding:12px 24px;display:flex;align-items:center;gap:16px}
+.brand{font-weight:800;display:flex;align-items:center;gap:8px;white-space:nowrap;flex-shrink:0;font-size:15px;letter-spacing:-.01em}
+.brand .dot{width:9px;height:9px;border-radius:50%;background:linear-gradient(135deg,var(--c0),var(--c4));flex-shrink:0}
+.brand .txt{white-space:nowrap}
+.navlinks{margin-left:auto;display:flex;align-items:center;gap:4px;flex-shrink:0}
+.navlinks a{padding:8px 14px;border-radius:10px;text-decoration:none;color:var(--text-secondary);font-size:14px;font-weight:600;transition:.15s}
+.navlinks a:hover{background:var(--bg-secondary);color:var(--text-primary)}
+.theme-toggle{display:inline-flex;gap:2px;background:var(--bg-secondary);border:1px solid var(--border);border-radius:999px;padding:3px}
+.theme-toggle button{padding:6px 10px;border:0;background:transparent;color:var(--text-secondary);border-radius:999px;cursor:pointer;font-size:13px;line-height:1;font-weight:600;transition:.15s}
+.theme-toggle button.active{background:var(--brand);color:#fff}
+.hero{padding:56px 0 36px}
+.kicker{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:800;color:var(--brand);background:var(--bg-tertiary);border:1px solid var(--border);padding:6px 12px;border-radius:999px;text-transform:uppercase;letter-spacing:.02em}
+[data-theme=dark] .kicker{background:rgba(99,102,241,.15);border-color:rgba(99,102,241,.25);color:#c7c9ff}
+.hero h1{font-size:clamp(36px,6vw,56px);margin:18px 0 10px;line-height:1.1;font-weight:900;letter-spacing:-.03em;word-break:keep-all}
+.hero .sub{color:var(--text-secondary);margin:0 0 24px;font-size:16px;line-height:1.55}
+.total{display:flex;align-items:baseline;gap:12px;margin:8px 0 26px}
+.total b{font-size:56px;font-weight:900;line-height:1;background:linear-gradient(135deg,var(--c0),var(--c1));-webkit-background-clip:text;background-clip:text;color:transparent}
+.total span{color:var(--text-secondary);font-size:15px;font-weight:500}
+.stats{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
+.stat{background:var(--bg-secondary);border:1px solid var(--border);border-radius:var(--radius-sm);padding:16px;box-shadow:var(--shadow);transition:.15s}
+.stat:hover{transform:translateY(-2px);box-shadow:var(--shadow-lg)}
+.stat .n{font-size:28px;font-weight:800;line-height:1}
+.stat .l{font-size:13px;color:var(--text-secondary);margin-top:6px;font-weight:600}
+.stat.c0{border-top:3px solid var(--c0)}.stat.c0 .n{color:var(--c0)}
+.stat.c1{border-top:3px solid var(--c1)}.stat.c1 .n{color:var(--c1)}
+.stat.c2{border-top:3px solid var(--c2)}.stat.c2 .n{color:var(--c2)}
+.stat.c3{border-top:3px solid var(--c3)}.stat.c3 .n{color:var(--c3)}
+.stat.c4{border-top:3px solid var(--c4)}.stat.c4 .n{color:var(--c4)}
+.stat.c5{border-top:3px solid #8b5cf6}.stat.c5 .n{color:#8b5cf6}
+.stat.c6{border-top:3px solid #f43f5e}.stat.c6 .n{color:#f43f5e}
+.anchornav{position:sticky;top:61px;z-index:40;background:var(--bg-primary);border-bottom:1px solid var(--border);padding:12px 0}
+.anchornav .wrap{display:flex;gap:8px;flex-wrap:wrap}
+.anchornav a{padding:7px 14px;border-radius:999px;background:var(--bg-secondary);border:1px solid var(--border);text-decoration:none;color:var(--text-secondary);font-size:13px;font-weight:600;transition:.15s}
+.anchornav a:hover{border-color:var(--brand);color:var(--brand)}
+.anchornav a.active{color:#fff;background:var(--brand);border-color:var(--brand)}
+section.block{padding:36px 0 10px}
+section.block h2{font-size:24px;margin:0 0 18px;display:flex;align-items:center;gap:10px;font-weight:800}
+section.block h2 .pill{font-size:12px;font-weight:800;color:#fff;background:var(--brand);border-radius:999px;padding:3px 10px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px}
+.card{position:relative;background:var(--bg-secondary);border:1px solid var(--border);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow);transition:transform .15s,border-color .15s,box-shadow .15s;display:flex;flex-direction:column;gap:10px}
+.card:hover{transform:translateY(-3px);border-color:#cfd3e6;box-shadow:var(--shadow-lg)}
+[data-theme=dark] .card:hover{border-color:#3a4150}
+.card:focus-within{border-color:var(--brand);box-shadow:0 0 0 3px color-mix(in srgb,var(--brand) 18%,transparent)}
+.num{position:absolute;top:-12px;left:18px;width:28px;height:28px;border-radius:50%;background:var(--brand);color:#fff;font-size:13px;font-weight:800;display:flex;align-items:center;justify-content:center;box-shadow:var(--shadow)}
+.card h3{font-size:16.5px;margin:6px 0 0;line-height:1.45;font-weight:700}
+.chip{display:inline-block;font-size:12px;font-weight:700;color:var(--text-secondary);background:var(--bg-primary);border:1px solid var(--border);border-radius:999px;padding:4px 10px;align-self:flex-start}
+.card p{margin:0;font-size:14px;color:var(--text-secondary);line-height:1.65}
+.more{margin-top:auto;align-self:flex-start;font-size:13.5px;font-weight:700;color:var(--brand);text-decoration:none;display:inline-flex;align-items:center;gap:4px;padding-top:4px}
+.more:hover{text-decoration:underline}
+footer{border-top:1px solid var(--border);margin-top:48px;padding:30px 0 56px;color:var(--text-secondary);font-size:13px;text-align:center}
+footer a{color:var(--brand);font-weight:600}
+@media(max-width:920px){.stats{grid-template-columns:repeat(3,1fr)}.anchornav{top:58px}}
+@media(max-width:680px){.wrap{padding:0 18px}.topnav .row{padding:12px 18px}.navlinks a{padding:7px 10px;font-size:13px}.stats{grid-template-columns:repeat(2,1fr)}.hero{padding:40px 0 28px}.hero h1{font-size:clamp(32px,9vw,46px)}}
+@media(max-width:480px){.brand{font-size:14px}.navlinks{gap:2px}.navlinks a{padding:6px 8px}.theme-toggle button{padding:5px 8px}.total b{font-size:48px}.stats{gap:10px}.stat{padding:14px}.stat .n{font-size:24px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.card,.stat,.cta,.day{transition:none}}
+:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+</style></head><body><header class="topnav"><div class="row"><div class="brand"><span class="dot"></span><span class="txt">AI HOT 晨报</span></div><nav class="navlinks"><a href="../index.html">今日</a><a href="../index.html#archive">归档</a><div class="theme-toggle" role="radiogroup" aria-label="主题"><button data-theme="light" role="radio" aria-checked="false">亮</button><button data-theme="dark" role="radio" aria-checked="false">暗</button><button data-theme="system" role="radio" aria-checked="true">自动</button></div></nav></div></header><main class="wrap"><div class="hero"><span class="kicker">AI HOT · 每日晨报</span><h1 id="title"></h1><p class="sub" id="subtitle"></p><div class="total"><b id="totalnum">0</b><span>条今日精选</span></div><div class="stats" id="stats"></div></div><nav class="anchornav"><div class="wrap" id="toc"></div></nav><div id="main"></div></main><footer class="wrap">共 <span id="footertotal">0</span> 条 · 数据源 <a href="https://aihot.news/daily/2026-12-04" target="_blank" rel="noopener noreferrer">AI HOT</a> · 基准日期 2026-12-04（北京时间）</footer><script id="payload" type="application/json">{"date": "2026-12-04", "total": 21, "sections": [{"label": "模型发布/更新", "items": [{"id": "lh39lmgejvzjio6dieq32pkd2", "title": "MiniMax 发布开源多模态 MoE 模型 MiniMax-M4，2.74T 总参数、1M token 上下文", "summary": "MiniMax 发布开源权重多模态 MoE 模型 MiniMax-M4，总参数 2.74T，每 token 激活 66B，支持 1M token 上下文窗口，权重即将开放。", "sourceName": "MiniMax GitHub", "sourceUrl": "https://github.com/MiniMax-AI/MiniMax-M4", "permalink": "https://aihot.news/items/lh39lmgejvzjio6dieq32pkd2"}, {"id": "tjd9bbn0m2du6kv0uu4lx4hcs", "title": "Black Forest Labs 发布 FLUX 3.1 Image 图像生成与编辑模型", "summary": "Black Forest Labs 发布 FLUX 3.1 Image，1 MP 生成仅需 3 秒、16 MP 不到 15 秒，第三方 Elo 排名较 FLUX 3 Image 上升 14 位并超过 Nano Banana 2.1。", "sourceName": "Black Forest Labs：Blog（网页）", "sourceUrl": "https://bfl.ai/blog/flux-3-1", "permalink": "https://aihot.news/items/tjd9bbn0m2du6kv0uu4lx4hcs"}, {"id": "naglf45177cbsywvvtc98aeq8", "title": "Google 发布 MedGemma 2 开源医疗模型，基于 Gemma 4 原生支持工具调用", "summary": "Google 宣布面向医疗 AI 开发者的开源模型 MedGemma 2 正式可用，基于 Gemma 4，将链式推理与结构化函数调用结合，可作为临床智能体的推理与编排骨干。", "sourceName": "Google Research：Blog（网页）", "sourceUrl": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/", "permalink": "https://aihot.news/items/naglf45177cbsywvvtc98aeq8"}, {"id": "p9wcv8c5kykn1w3ua1xu01ij0", "title": "Microsoft 发布语音识别模型 MAI Transcribe 2.5，覆盖 65 种语言", "summary": "Microsoft 发布语音识别模型 MAI Transcribe 2.5，支持 65 种语言、最多 10,000 个关键词偏置，价格 $0.10 每小时音频，一小时音频可在 6 秒内转写完成。", "sourceName": "Microsoft AI：官方博客（RSS）", "sourceUrl": "https://microsoft.ai/news/mai-transcribe-2-5/", "permalink": "https://aihot.news/items/p9wcv8c5kykn1w3ua1xu01ij0"}, {"id": "uoe9i1e84aptoxgf8nhk6zp68", "title": "面壁智能开源 MiniCPM5-15B-A2.5B 端侧 Agent 基础模型", "summary": "面壁智能 OpenBMB 发布开源基础模型 MiniCPM5-15B-A2.5B，面向端侧智能体，总参数 15B、激活参数仅 2.5B。", "sourceName": "X：面壁智能 OpenBMB (@OpenBMB)", "sourceUrl": "https://x.com/OpenBMB/status/2128481966773452987", "permalink": "https://aihot.news/items/uoe9i1e84aptoxgf8nhk6zp68"}]}, {"label": "行业动态", "items": [{"id": "xvlhbknjgzhvl3zpfxr3qsa0t", "title": "Cognition 完成 30 亿美元融资，估值达 780 亿美元", "summary": "Cognition 宣布以 780 亿美元估值融资超 30 亿美元，由 Founders Fund、General Catalyst、Lightspeed、Khosla Ventures 和 Avenir 领投。", "sourceName": "Cognition 模型 / Devin 博客（网页）", "sourceUrl": "https://cognition.com/blog/cognition-at-78b", "permalink": "https://aihot.news/items/xvlhbknjgzhvl3zpfxr3qsa0t"}, {"id": "cixfia95kxof1q17n10fzpls1", "title": "国内首起 AI 服务提供者涉黄案二审宣判：罪名改为制作、传播淫秽物品牟利罪，刑期不变", "summary": "国内首起 AI 服务提供者涉黄获刑案于 12 月 3 日上午在上海市第一中级人民法院二审当庭宣判，两名被告人分别获刑四年、一年半，刑期不变，罪名从一审的制作淫秽物品牟利罪改为制作、传播淫秽物品牟利罪。案涉 AI 伴侣应用 Alien Chat 被查明通过编写、修改系统提示词突破大语言模型道德限制输出淫秽内容，App 注册用户 11.6 万人、付费用户 2.4 万人，收取会员充值费 363 万余元。", "sourceName": "IT之家·人工智能", "sourceUrl": "https://www.ithome.com/1/036/607.htm", "permalink": "https://aihot.news/items/cixfia95kxof1q17n10fzpls1"}, {"id": "ad61oe340jk6j3nh81x1591d0", "title": "NSA 要求国家安全系统立即迁移后量子密码，前沿实验室密码学传闻获证实", "summary": "Latent Space 日报报道 NSA 要求美国国家安全系统的所有者和供应商立即加速迁移到后量子（PQ）密码，理由是前沿 AI 实验室私下披露的当今密码学发现；Cloudflare CEO Matthew Prince 称该警告与 Anthropic CIRG 格密码论文无关。", "sourceName": "Latent Space（RSS）", "sourceUrl": "https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/", "permalink": "https://aihot.news/items/ad61oe340jk6j3nh81x1591d0"}]}, {"label": "论文研究", "items": [{"id": "k484dos1zae0nszd44tmmxtjy", "title": "Meta 用 AI 改进 AEGIS-128L 密码安全边际分析", "summary": "Meta 发布 AI 辅助密码分析结果，在 AEGIS-128L 弱化版本上两项指标超越已发表最佳成果：可观测 keystream 区分器从 2 轮推进到 4 轮，数据需求从 2¹²⁸ 降至 2¹⁶（65,536 次加密）；内部状态六轮结果用减少 2⁹⁶ 倍的数据复现。", "sourceName": "Meta Engineering Blog（RSS）", "sourceUrl": "https://engineering.fb.com/2026/12/02/security/using-ai-to-expand-the-cryptanalytic-frontiers-of-aegis-128l/", "permalink": "https://aihot.news/items/k484dos1zae0nszd44tmmxtjy"}, {"id": "se5rte1whdam0v3yy699kskjz", "title": "Fireworks AI 扩展 Specialized Intelligence Index：87 家伙伴、134 个基准展示开源模型在真实工作中的表现", "summary": "Fireworks AI 宣布 Specialized Intelligence Index 扩展，Zoom、ServiceNow、HubSpot、You.com 等 45 家伙伴新增 68 个基准，使 Index 达到 87 家伙伴、20 个领域、134 项评测。", "sourceName": "Fireworks AI（网页）", "sourceUrl": "https://fireworks.ai/blog/practitioners-show-where-open-models-are-closing-the-performance-gap-on-real-work/", "permalink": "https://aihot.news/items/se5rte1whdam0v3yy699kskjz"}, {"id": "l1hqmz7nuxxq8l3uj5v269hbx", "title": "Apple 发布 FastFrames 自回归视频扩散模型，实现交互级延迟", "summary": "Apple 机器学习研究团队发布 FastFrames，一系列自回归视频扩散模型，在不牺牲质量的前提下实现交互级延迟。研究发现 VAE 解码和 KV cache 更新等常被视为固定实现的环节占端到端推理延迟一半以上，作者用轻量替代方案替换它们。", "sourceName": "Apple Machine Learning Research（RSS）", "sourceUrl": "https://machinelearning.apple.com/research/fastframes-video-generation", "permalink": "https://aihot.news/items/l1hqmz7nuxxq8l3uj5v269hbx"}]}, {"label": "技巧与观点", "items": [{"id": "rqewu49razhy8anz26keaq4s8", "title": "Factory 开源 migrate-post-quantum 技能，用 AI Agent 审计并迁移到后量子密码", "summary": "Factory 发布开源技能 migrate-post-quantum，指导 AI Agent 盘点系统中使用 RSA、椭圆曲线密码和 Diffie-Hellman 的位置，按紧迫度排序并提交修复 pull request，兼容 Factory Droid 及任何支持 Agent Skills 格式的智能体。", "sourceName": "Factory 研究 / 产品（RSS）", "sourceUrl": "https://factory.com/news/migrate-post-quantum", "permalink": "https://aihot.news/items/rqewu49razhy8anz26keaq4s8"}]}, {"label": "快讯", "items": [{"id": "f6a8lbw8efzb36x3cnqzbpvz5", "title": "Grok Bot 工程负责人分享仓库智能体文本审计提示词", "summary": "", "sourceName": "X：Lauren Tan（SpaceXSI，Grok Bot 工程负责人） (@poteto)", "sourceUrl": "https://x.com/poteto/status/2128595523787431957", "permalink": "https://aihot.news/items/f6a8lbw8efzb36x3cnqzbpvz5"}, {"id": "fsxtu0dgtp15jitmmalkwyo21", "title": "Google Labs 推出实验性游戏创作画布 Pillowfort", "summary": "", "sourceName": "X：Google Labs (@GoogleLabs)", "sourceUrl": "https://x.com/GoogleLabs/status/2128554301614420249", "permalink": "https://aihot.news/items/fsxtu0dgtp15jitmmalkwyo21"}, {"id": "dkcn21py7fowx9fcu7elnyfor", "title": "Ai2 发布开源视觉语言模型 Molmo 3，带来 3D 理解与空间定位能力", "summary": "", "sourceName": "Ai2 / Allen Institute for AI（RSS）", "sourceUrl": "https://allenai.org/blog/molmo3", "permalink": "https://aihot.news/items/dkcn21py7fowx9fcu7elnyfor"}, {"id": "sa7x3ajy0luf53t3idq928zru", "title": "MiniMax M4 上线 OpenRouter 并支持视频输入", "summary": "", "sourceName": "X：MiniMax (@MiniMax_AI)", "sourceUrl": "https://x.com/MiniMax_AI/status/2128587377556013236", "permalink": "https://aihot.news/items/sa7x3ajy0luf53t3idq928zru"}, {"id": "iz0m4664piqiidm3oegom9cct", "title": "Anthropic 发布 2026 美国中期选举期间 Claude 使用回顾", "summary": "", "sourceName": "Anthropic：Research（发表成果 · 网页）", "sourceUrl": "https://www.anthropic.com/research/2026-midterms", "permalink": "https://aihot.news/items/iz0m4664piqiidm3oegom9cct"}, {"id": "umsqqc2wuh2pgsuzsb9xurilm", "title": "Linear 推出 Documents 文档功能", "summary": "", "sourceName": "Linear：Now（RSS）", "sourceUrl": "https://linear.app/now/documents", "permalink": "https://aihot.news/items/umsqqc2wuh2pgsuzsb9xurilm"}]}, {"label": "今日焦点", "items": [{"id": "xvlhbknjgzhvl3zpfxr3qsa0t", "title": "Cognition 完成 30 亿美元融资，估值达 780 亿美元", "summary": "Cognition 宣布以 780 亿美元估值融资超 30 亿美元，由 Founders Fund、General Catalyst、Lightspeed、Khosla Ventures 和 Avenir 领投。", "sourceName": "Cognition 模型 / Devin 博客（网页）", "sourceUrl": "https://cognition.com/blog/cognition-at-78b", "permalink": "https://aihot.news/items/xvlhbknjgzhvl3zpfxr3qsa0t"}, {"id": "tjd9bbn0m2du6kv0uu4lx4hcs", "title": "Black Forest Labs 发布 FLUX 3.1 Image 图像生成与编辑模型", "summary": "Black Forest Labs 发布 FLUX 3.1 Image，1 MP 生成仅需 3 秒、16 MP 不到 15 秒，第三方 Elo 排名较 FLUX 3 Image 上升 14 位并超过 Nano Banana 2.1。", "sourceName": "Black Forest Labs：Blog（网页）", "sourceUrl": "https://bfl.ai/blog/flux-3-1", "permalink": "https://aihot.news/items/tjd9bbn0m2du6kv0uu4lx4hcs"}, {"id": "cixfia95kxof1q17n10fzpls1", "title": "国内首起 AI 服务提供者涉黄案二审宣判：罪名改为制作、传播淫秽物品牟利罪，刑期不变", "summary": "国内首起 AI 服务提供者涉黄获刑案于 12 月 3 日上午在上海市第一中级人民法院二审当庭宣判，两名被告人分别获刑四年、一年半，刑期不变，罪名从一审的制作淫秽物品牟利罪改为制作、传播淫秽物品牟利罪。案涉 AI 伴侣应用 Alien Chat 被查明通过编写、修改系统提示词突破大语言模型道德限制输出淫秽内容，App 注册用户 11.6 万人、付费用户 2.4 万人，收取会员充值费 363 万余元。", "sourceName": "IT之家·人工智能", "sourceUrl": "https://www.ithome.com/1/036/607.htm", "permalink": "https://aihot.news/items/cixfia95kxof1q17n10fzpls1"}]}], "attribution": {"canonical": "https://aihot.news/daily/2026-12-04"}, "generatedAt": "2026-12-04T00:00:25.428Z", "windowStart": "2026-12-03T00:00:00.000Z", "windowEnd": "2026-12-04T00:00:00.000Z"}</script><script>
+class ThemeManager{
+  constructor(){this.current=this.stored()||this.system();this.apply(this.current);this.init();}
+  system(){return matchMedia("(prefers-color-scheme:dark)").matches?"dark":"light";}
+  stored(){return localStorage.getItem("theme");}
+  apply(t){if(t==="system"){document.documentElement.removeAttribute("data-theme");localStorage.removeItem("theme");}else{document.documentElement.setAttribute("data-theme",t);localStorage.setItem("theme",t);}this.current=t;this.ui();}
+  init(){var t=document.querySelector(".theme-toggle");if(t)t.addEventListener("click",function(e){var b=e.target.closest("button[data-theme]");if(b)this.apply(b.dataset.theme);}.bind(this));}
+  ui(){document.querySelectorAll(".theme-toggle button").forEach(function(b){var on=b.dataset.theme===this.current;b.classList.toggle("active",on);b.setAttribute("aria-checked",on);}.bind(this));}
+}
+(function(){
+  function esc(s){return String(s==null?"":s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;"}[c];});}
+  function bj(d,o){return new Intl.DateTimeFormat("zh-CN",Object.assign({timeZone:"Asia/Shanghai"},o)).format(d);}
+  function pUTC(s){try{return s?new Date(s):null;}catch(e){return null;}}
+  var P=JSON.parse(document.getElementById("payload").textContent);
+  document.getElementById("title").textContent="AI 日报 · "+P.date;
+  var g=pUTC(P.generatedAt),ws=pUTC(P.windowStart),we=pUTC(P.windowEnd),sub=[];
+  if(g)sub.push("生成于 "+bj(g,{month:"long",day:"numeric",hour:"2-digit",minute:"2-digit",hour12:false})+"（北京时间）");
+  if(ws&&we)sub.push("数据窗口："+bj(ws,{month:"long",day:"numeric"})+" – "+bj(we,{month:"long",day:"numeric"}));
+  document.getElementById("subtitle").textContent=sub.join(" · ");
+  document.getElementById("totalnum").textContent=P.total;
+  var stats=document.getElementById("stats");
+  P.sections.forEach(function(s,i){var d=document.createElement("div");d.className="stat c"+i;d.innerHTML='<div class="n">'+s.items.length+'</div><div class="l">'+esc(s.label)+'</div>';stats.appendChild(d);});
+  var toc=document.getElementById("toc");
+  P.sections.forEach(function(s,i){var a=document.createElement("a");a.href="#sec"+i;a.textContent=s.label;toc.appendChild(a);});
+  var main=document.getElementById("main"),n=0;
+  P.sections.forEach(function(s,i){
+    var sec=document.createElement("section");sec.className="block";sec.id="sec"+i;
+    var h=document.createElement("h2");h.innerHTML=esc(s.label)+' <span class="pill">'+s.items.length+'</span>';sec.appendChild(h);
+    var grid=document.createElement("div");grid.className="grid";
+    s.items.forEach(function(it){n++;var url=it.sourceUrl||it.permalink||"#";
+      var art=document.createElement("article");art.className="card";
+      art.innerHTML='<span class="num">'+n+'</span><h3>'+esc(it.title)+'</h3>'+(it.sourceName?'<span class="chip">'+esc(it.sourceName)+'</span>':'')+'<p>'+esc(it.summary||"")+'</p><a class="more" href="'+esc(url)+'" target="_blank" rel="noopener noreferrer">阅读原文 →</a>';
+      grid.appendChild(art);});
+    sec.appendChild(grid);main.appendChild(sec);
+  });
+  if(!P.sections.length)document.getElementById("main").innerHTML=`<p class="empty">今日暂无精选内容</p>`;
+  document.getElementById("footertotal").textContent=P.total;
+  new ThemeManager();
+  var anchors=[].slice.call(toc.querySelectorAll("a"));
+  if("IntersectionObserver" in window){
+    var obs=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)anchors.forEach(function(a){a.classList.toggle("active",a.getAttribute("href")==="#"+e.target.id);});});},{rootMargin:"-30% 0px -60% 0px"});
+    P.sections.forEach(function(s,i){var el=document.getElementById("sec"+i);if(el)obs.observe(el);});
+  }
+})();</script></body></html>
