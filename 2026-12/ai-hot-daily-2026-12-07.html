@@ -1,0 +1,108 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AI 日报 · 2026-12-07</title><style>
+:root{--bg-primary:#f6f7fb;--bg-secondary:#fff;--bg-tertiary:#eef0f5;--text-primary:#1f2430;--text-secondary:#6b7280;--border:#e2e5ee;--brand:#4f46e5;--brand-600:#4338ca;--c0:#6366f1;--c1:#0ea5e9;--c2:#10b981;--c3:#f59e0b;--c4:#ec4899;--shadow:0 1px 2px rgba(16,24,40,.06),0 8px 24px rgba(16,24,40,.06);--shadow-lg:0 12px 32px rgba(16,24,40,.1);--radius:16px;--radius-sm:12px}
+[data-theme=dark]{--bg-primary:#0b0d12;--bg-secondary:#151820;--bg-tertiary:#1c1f2a;--text-primary:#f0f2f8;--text-secondary:#9aa3b2;--border:#252a38;--brand:#6366f1;--brand-600:#818cf8;--shadow:0 1px 2px rgba(0,0,0,.4),0 8px 24px rgba(0,0,0,.35);--shadow-lg:0 12px 32px rgba(0,0,0,.45)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg-primary:#0b0d12;--bg-secondary:#151820;--bg-tertiary:#1c1f2a;--text-primary:#f0f2f8;--text-secondary:#9aa3b2;--border:#252a38;--brand:#6366f1;--brand-600:#818cf8;--shadow:0 1px 2px rgba(0,0,0,.4),0 8px 24px rgba(0,0,0,.35);--shadow-lg:0 12px 32px rgba(0,0,0,.45)}}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei","Segoe UI",sans-serif;background:var(--bg-primary);color:var(--text-primary);line-height:1.6;transition:background .3s,color .3s}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+.topnav{position:sticky;top:0;z-index:50;backdrop-filter:saturate(180%) blur(12px);background:color-mix(in srgb,var(--bg-primary) 86%,transparent);border-bottom:1px solid var(--border)}
+.topnav .row{max-width:1120px;margin:0 auto;padding:12px 24px;display:flex;align-items:center;gap:16px}
+.brand{font-weight:800;display:flex;align-items:center;gap:8px;white-space:nowrap;flex-shrink:0;font-size:15px;letter-spacing:-.01em}
+.brand .dot{width:9px;height:9px;border-radius:50%;background:linear-gradient(135deg,var(--c0),var(--c4));flex-shrink:0}
+.brand .txt{white-space:nowrap}
+.navlinks{margin-left:auto;display:flex;align-items:center;gap:4px;flex-shrink:0}
+.navlinks a{padding:8px 14px;border-radius:10px;text-decoration:none;color:var(--text-secondary);font-size:14px;font-weight:600;transition:.15s}
+.navlinks a:hover{background:var(--bg-secondary);color:var(--text-primary)}
+.theme-toggle{display:inline-flex;gap:2px;background:var(--bg-secondary);border:1px solid var(--border);border-radius:999px;padding:3px}
+.theme-toggle button{padding:6px 10px;border:0;background:transparent;color:var(--text-secondary);border-radius:999px;cursor:pointer;font-size:13px;line-height:1;font-weight:600;transition:.15s}
+.theme-toggle button.active{background:var(--brand);color:#fff}
+.hero{padding:56px 0 36px}
+.kicker{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:800;color:var(--brand);background:var(--bg-tertiary);border:1px solid var(--border);padding:6px 12px;border-radius:999px;text-transform:uppercase;letter-spacing:.02em}
+[data-theme=dark] .kicker{background:rgba(99,102,241,.15);border-color:rgba(99,102,241,.25);color:#c7c9ff}
+.hero h1{font-size:clamp(36px,6vw,56px);margin:18px 0 10px;line-height:1.1;font-weight:900;letter-spacing:-.03em;word-break:keep-all}
+.hero .sub{color:var(--text-secondary);margin:0 0 24px;font-size:16px;line-height:1.55}
+.total{display:flex;align-items:baseline;gap:12px;margin:8px 0 26px}
+.total b{font-size:56px;font-weight:900;line-height:1;background:linear-gradient(135deg,var(--c0),var(--c1));-webkit-background-clip:text;background-clip:text;color:transparent}
+.total span{color:var(--text-secondary);font-size:15px;font-weight:500}
+.stats{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
+.stat{background:var(--bg-secondary);border:1px solid var(--border);border-radius:var(--radius-sm);padding:16px;box-shadow:var(--shadow);transition:.15s}
+.stat:hover{transform:translateY(-2px);box-shadow:var(--shadow-lg)}
+.stat .n{font-size:28px;font-weight:800;line-height:1}
+.stat .l{font-size:13px;color:var(--text-secondary);margin-top:6px;font-weight:600}
+.stat.c0{border-top:3px solid var(--c0)}.stat.c0 .n{color:var(--c0)}
+.stat.c1{border-top:3px solid var(--c1)}.stat.c1 .n{color:var(--c1)}
+.stat.c2{border-top:3px solid var(--c2)}.stat.c2 .n{color:var(--c2)}
+.stat.c3{border-top:3px solid var(--c3)}.stat.c3 .n{color:var(--c3)}
+.stat.c4{border-top:3px solid var(--c4)}.stat.c4 .n{color:var(--c4)}
+.stat.c5{border-top:3px solid #8b5cf6}.stat.c5 .n{color:#8b5cf6}
+.stat.c6{border-top:3px solid #f43f5e}.stat.c6 .n{color:#f43f5e}
+.anchornav{position:sticky;top:61px;z-index:40;background:var(--bg-primary);border-bottom:1px solid var(--border);padding:12px 0}
+.anchornav .wrap{display:flex;gap:8px;flex-wrap:wrap}
+.anchornav a{padding:7px 14px;border-radius:999px;background:var(--bg-secondary);border:1px solid var(--border);text-decoration:none;color:var(--text-secondary);font-size:13px;font-weight:600;transition:.15s}
+.anchornav a:hover{border-color:var(--brand);color:var(--brand)}
+.anchornav a.active{color:#fff;background:var(--brand);border-color:var(--brand)}
+section.block{padding:36px 0 10px}
+section.block h2{font-size:24px;margin:0 0 18px;display:flex;align-items:center;gap:10px;font-weight:800}
+section.block h2 .pill{font-size:12px;font-weight:800;color:#fff;background:var(--brand);border-radius:999px;padding:3px 10px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px}
+.card{position:relative;background:var(--bg-secondary);border:1px solid var(--border);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow);transition:transform .15s,border-color .15s,box-shadow .15s;display:flex;flex-direction:column;gap:10px}
+.card:hover{transform:translateY(-3px);border-color:#cfd3e6;box-shadow:var(--shadow-lg)}
+[data-theme=dark] .card:hover{border-color:#3a4150}
+.card:focus-within{border-color:var(--brand);box-shadow:0 0 0 3px color-mix(in srgb,var(--brand) 18%,transparent)}
+.num{position:absolute;top:-12px;left:18px;width:28px;height:28px;border-radius:50%;background:var(--brand);color:#fff;font-size:13px;font-weight:800;display:flex;align-items:center;justify-content:center;box-shadow:var(--shadow)}
+.card h3{font-size:16.5px;margin:6px 0 0;line-height:1.45;font-weight:700}
+.chip{display:inline-block;font-size:12px;font-weight:700;color:var(--text-secondary);background:var(--bg-primary);border:1px solid var(--border);border-radius:999px;padding:4px 10px;align-self:flex-start}
+.card p{margin:0;font-size:14px;color:var(--text-secondary);line-height:1.65}
+.more{margin-top:auto;align-self:flex-start;font-size:13.5px;font-weight:700;color:var(--brand);text-decoration:none;display:inline-flex;align-items:center;gap:4px;padding-top:4px}
+.more:hover{text-decoration:underline}
+footer{border-top:1px solid var(--border);margin-top:48px;padding:30px 0 56px;color:var(--text-secondary);font-size:13px;text-align:center}
+footer a{color:var(--brand);font-weight:600}
+@media(max-width:920px){.stats{grid-template-columns:repeat(3,1fr)}.anchornav{top:58px}}
+@media(max-width:680px){.wrap{padding:0 18px}.topnav .row{padding:12px 18px}.navlinks a{padding:7px 10px;font-size:13px}.stats{grid-template-columns:repeat(2,1fr)}.hero{padding:40px 0 28px}.hero h1{font-size:clamp(32px,9vw,46px)}}
+@media(max-width:480px){.brand{font-size:14px}.navlinks{gap:2px}.navlinks a{padding:6px 8px}.theme-toggle button{padding:5px 8px}.total b{font-size:48px}.stats{gap:10px}.stat{padding:14px}.stat .n{font-size:24px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.card,.stat,.cta,.day{transition:none}}
+:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+</style></head><body><header class="topnav"><div class="row"><div class="brand"><span class="dot"></span><span class="txt">AI HOT 晨报</span></div><nav class="navlinks"><a href="../index.html">今日</a><a href="../index.html#archive">归档</a><div class="theme-toggle" role="radiogroup" aria-label="主题"><button data-theme="light" role="radio" aria-checked="false">亮</button><button data-theme="dark" role="radio" aria-checked="false">暗</button><button data-theme="system" role="radio" aria-checked="true">自动</button></div></nav></div></header><main class="wrap"><div class="hero"><span class="kicker">AI HOT · 每日晨报</span><h1 id="title"></h1><p class="sub" id="subtitle"></p><div class="total"><b id="totalnum">0</b><span>条今日精选</span></div><div class="stats" id="stats"></div></div><nav class="anchornav"><div class="wrap" id="toc"></div></nav><div id="main"></div></main><footer class="wrap">共 <span id="footertotal">0</span> 条 · 数据源 <a href="https://aihot.news/daily/2026-12-07" target="_blank" rel="noopener noreferrer">AI HOT</a> · 基准日期 2026-12-07（北京时间）</footer><script id="payload" type="application/json">{"date": "2026-12-07", "total": 11, "sections": [{"label": "行业动态", "items": [{"id": "is5kvohl0trevkcn7y0exjn48", "title": "Clay 数学研究所认可 Anthropic 数学家黎曼猜想证明的历史意义，但暂不发放百万美元奖金", "summary": "Clay 数学研究所称 Anthropic 数学家 Levent Alpöge 经形式化验证的黎曼猜想证明是具有巨大历史意义的时刻，但仅靠形式化验证不足以获得 100 万美元千禧年大奖，还须数学家真正理解证明并获得广泛接受。", "sourceName": "The Decoder：AI News（RSS）", "sourceUrl": "https://the-decoder.com/clay-mathematics-institute-calls-the-riemann-proof-a-moment-of-enormous-historic-significance-but-wont-pay-until-humans-understand-it/", "permalink": "https://aihot.news/items/is5kvohl0trevkcn7y0exjn48"}, {"id": "grgwbls2gm409v4vnzh5el8g9", "title": "消息称 NSA 拟大范围限制 AI 密码学研究，谷歌、OpenAI 及 Anthropic 已暂停相关研究", "summary": "据路透社 12 月 6 日报道，美国国家安全局（NSA）拟对 AI 企业密码学研究推出大范围限制，包括要求从业者持安全许可、限制商用 AI 搜寻加密漏洞、重大发现先交 NSA 审阅。", "sourceName": "IT之家·人工智能", "sourceUrl": "https://www.ithome.com/1/037/798.htm", "permalink": "https://aihot.news/items/grgwbls2gm409v4vnzh5el8g9"}, {"id": "xxoh229389ls5p4v77o8sx32a", "title": "Hugging Face CEO Clément Delangue 分享 CBS Face the Nation 采访视频", "summary": "Hugging Face CEO Clément Delangue 转发自己在 CBS Face the Nation 节目接受 Margaret Brennan 采访的视频。他表示采访时间太短，没能谈到开源 AI 等其他重要话题。引用内容提到 Hugging Face 是一家人工智能公司，正处于被 Nvidia 收购的过程中。", "sourceName": "X：Clément Delangue（Hugging Face CEO） (@ClementDelangue)", "sourceUrl": "https://x.com/ClementDelangue/status/2129624519023469036", "permalink": "https://aihot.news/items/xxoh229389ls5p4v77o8sx32a"}, {"id": "ky4elc2n99ufxed6nny04x6q0", "title": "François Chollet 称 ECC 已被削弱，256 bit 及以下应视为不安全", "summary": "François Chollet 转引 Anthropic 与 OpenAI 关于密码学近期进展的联合声明，称 ECC 已被破解或削弱。他表示 256 bit 及以下强度应视为不安全，用相当有限的算力即可破解，攻击不仅理论可行而且具备现实操作性。", "sourceName": "X：Francois Chollet (@fchollet)", "sourceUrl": "https://x.com/fchollet/status/2129285542634570186", "permalink": "https://aihot.news/items/ky4elc2n99ufxed6nny04x6q0"}, {"id": "t8i5y93eswhnsvizx4fpohrm6", "title": "YouTube 宣布不再为纯 AI 生成曲目支付音乐订阅分成", "summary": "Mustafa Suleyman 转引 YouTube CEO Neal Mohan 的公告，YouTube 将停止为 100% AI 生成的曲目支付音乐订阅分成，让收益流向真人创作者。同时推出帮助艺人查找并要求下架模仿其嗓音的 AI 歌曲、在推荐中优先真人音乐并减少低质 AI 曲目。", "sourceName": "X：Mustafa Suleyman（Microsoft AI CEO） (@mustafasuleyman)", "sourceUrl": "https://x.com/mustafasuleyman/status/2129628585657094295", "permalink": "https://aihot.news/items/t8i5y93eswhnsvizx4fpohrm6"}]}, {"label": "技巧与观点", "items": [{"id": "esdmdcb323qh4itvayb0zzlpp", "title": "Anthropic 员工实测 Claude Code /goal：Stop hook 驱动目标检查直到条件达成", "summary": "Ado Kukic 演示 Claude Code 的 /goal 底层是会话级 Stop prompt hook，检查器读取目标和对话，每次拒绝继续都附带引导下一轮的理由。", "sourceName": "X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)", "sourceUrl": "https://x.com/adocomplete/status/2129653467438624817", "permalink": "https://aihot.news/items/esdmdcb323qh4itvayb0zzlpp"}, {"id": "ld81vvm5nmclj5b1cr9tebahi", "title": "Anthropic 演示 Advent of Claude 第5天：让 Artifacts 直接调用 Claude", "summary": "Anthropic 开发者关系员工 Ado Kukic 在 Advent of Claude 2026 第5天的视频中演示，一个 Artifact 可以直接调用 Claude 本身。用户只要要求一个游戏、导师或教练，生成的页面就能回应用户输入并动态调整，全程无需接触 API key，也不需要任何托管。", "sourceName": "X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)", "sourceUrl": "https://x.com/adocomplete/status/2129365260142551501", "permalink": "https://aihot.news/items/ld81vvm5nmclj5b1cr9tebahi"}]}, {"label": "快讯", "items": [{"id": "meyifrvongrxyvq6jmpjyxhtx", "title": "Anthropic 员工讲解 Claude 聊天内交互式可视化的用法", "summary": "", "sourceName": "X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)", "sourceUrl": "https://x.com/adocomplete/status/2129687810810724826", "permalink": "https://aihot.news/items/meyifrvongrxyvq6jmpjyxhtx"}]}, {"label": "今日焦点", "items": [{"id": "grgwbls2gm409v4vnzh5el8g9", "title": "消息称 NSA 拟大范围限制 AI 密码学研究，谷歌、OpenAI 及 Anthropic 已暂停相关研究", "summary": "据路透社 12 月 6 日报道，美国国家安全局（NSA）拟对 AI 企业密码学研究推出大范围限制，包括要求从业者持安全许可、限制商用 AI 搜寻加密漏洞、重大发现先交 NSA 审阅。", "sourceName": "IT之家·人工智能", "sourceUrl": "https://www.ithome.com/1/037/798.htm", "permalink": "https://aihot.news/items/grgwbls2gm409v4vnzh5el8g9"}, {"id": "xxoh229389ls5p4v77o8sx32a", "title": "Hugging Face CEO Clément Delangue 分享 CBS Face the Nation 采访视频", "summary": "Hugging Face CEO Clément Delangue 转发自己在 CBS Face the Nation 节目接受 Margaret Brennan 采访的视频。他表示采访时间太短，没能谈到开源 AI 等其他重要话题。引用内容提到 Hugging Face 是一家人工智能公司，正处于被 Nvidia 收购的过程中。", "sourceName": "X：Clément Delangue（Hugging Face CEO） (@ClementDelangue)", "sourceUrl": "https://x.com/ClementDelangue/status/2129624519023469036", "permalink": "https://aihot.news/items/xxoh229389ls5p4v77o8sx32a"}, {"id": "ky4elc2n99ufxed6nny04x6q0", "title": "François Chollet 称 ECC 已被削弱，256 bit 及以下应视为不安全", "summary": "François Chollet 转引 Anthropic 与 OpenAI 关于密码学近期进展的联合声明，称 ECC 已被破解或削弱。他表示 256 bit 及以下强度应视为不安全，用相当有限的算力即可破解，攻击不仅理论可行而且具备现实操作性。", "sourceName": "X：Francois Chollet (@fchollet)", "sourceUrl": "https://x.com/fchollet/status/2129285542634570186", "permalink": "https://aihot.news/items/ky4elc2n99ufxed6nny04x6q0"}]}], "attribution": {"canonical": "https://aihot.news/daily/2026-12-07"}, "generatedAt": "2026-12-07T00:00:11.985Z", "windowStart": "2026-12-06T00:00:00.000Z", "windowEnd": "2026-12-07T00:00:00.000Z"}</script><script>
+class ThemeManager{
+  constructor(){this.current=this.stored()||this.system();this.apply(this.current);this.init();}
+  system(){return matchMedia("(prefers-color-scheme:dark)").matches?"dark":"light";}
+  stored(){return localStorage.getItem("theme");}
+  apply(t){if(t==="system"){document.documentElement.removeAttribute("data-theme");localStorage.removeItem("theme");}else{document.documentElement.setAttribute("data-theme",t);localStorage.setItem("theme",t);}this.current=t;this.ui();}
+  init(){var t=document.querySelector(".theme-toggle");if(t)t.addEventListener("click",function(e){var b=e.target.closest("button[data-theme]");if(b)this.apply(b.dataset.theme);}.bind(this));}
+  ui(){document.querySelectorAll(".theme-toggle button").forEach(function(b){var on=b.dataset.theme===this.current;b.classList.toggle("active",on);b.setAttribute("aria-checked",on);}.bind(this));}
+}
+(function(){
+  function esc(s){return String(s==null?"":s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;"}[c];});}
+  function bj(d,o){return new Intl.DateTimeFormat("zh-CN",Object.assign({timeZone:"Asia/Shanghai"},o)).format(d);}
+  function pUTC(s){try{return s?new Date(s):null;}catch(e){return null;}}
+  var P=JSON.parse(document.getElementById("payload").textContent);
+  document.getElementById("title").textContent="AI 日报 · "+P.date;
+  var g=pUTC(P.generatedAt),ws=pUTC(P.windowStart),we=pUTC(P.windowEnd),sub=[];
+  if(g)sub.push("生成于 "+bj(g,{month:"long",day:"numeric",hour:"2-digit",minute:"2-digit",hour12:false})+"（北京时间）");
+  if(ws&&we)sub.push("数据窗口："+bj(ws,{month:"long",day:"numeric"})+" – "+bj(we,{month:"long",day:"numeric"}));
+  document.getElementById("subtitle").textContent=sub.join(" · ");
+  document.getElementById("totalnum").textContent=P.total;
+  var stats=document.getElementById("stats");
+  P.sections.forEach(function(s,i){var d=document.createElement("div");d.className="stat c"+i;d.innerHTML='<div class="n">'+s.items.length+'</div><div class="l">'+esc(s.label)+'</div>';stats.appendChild(d);});
+  var toc=document.getElementById("toc");
+  P.sections.forEach(function(s,i){var a=document.createElement("a");a.href="#sec"+i;a.textContent=s.label;toc.appendChild(a);});
+  var main=document.getElementById("main"),n=0;
+  P.sections.forEach(function(s,i){
+    var sec=document.createElement("section");sec.className="block";sec.id="sec"+i;
+    var h=document.createElement("h2");h.innerHTML=esc(s.label)+' <span class="pill">'+s.items.length+'</span>';sec.appendChild(h);
+    var grid=document.createElement("div");grid.className="grid";
+    s.items.forEach(function(it){n++;var url=it.sourceUrl||it.permalink||"#";
+      var art=document.createElement("article");art.className="card";
+      art.innerHTML='<span class="num">'+n+'</span><h3>'+esc(it.title)+'</h3>'+(it.sourceName?'<span class="chip">'+esc(it.sourceName)+'</span>':'')+'<p>'+esc(it.summary||"")+'</p><a class="more" href="'+esc(url)+'" target="_blank" rel="noopener noreferrer">阅读原文 →</a>';
+      grid.appendChild(art);});
+    sec.appendChild(grid);main.appendChild(sec);
+  });
+  if(!P.sections.length)document.getElementById("main").innerHTML=`<p class="empty">今日暂无精选内容</p>`;
+  document.getElementById("footertotal").textContent=P.total;
+  new ThemeManager();
+  var anchors=[].slice.call(toc.querySelectorAll("a"));
+  if("IntersectionObserver" in window){
+    var obs=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)anchors.forEach(function(a){a.classList.toggle("active",a.getAttribute("href")==="#"+e.target.id);});});},{rootMargin:"-30% 0px -60% 0px"});
+    P.sections.forEach(function(s,i){var el=document.getElementById("sec"+i);if(el)obs.observe(el);});
+  }
+})();</script></body></html>
