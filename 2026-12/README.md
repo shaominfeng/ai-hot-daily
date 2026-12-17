@@ -1,6 +1,6 @@
 # AI HOT 晨报 · 2026-12
 
-本月共 11 篇。
+本月共 12 篇。
 
 🌐 在线阅读（GitHub Pages）：https://shaominfeng.github.io/ai-hot-daily/2026-12/
 
@@ -16,5 +16,6 @@
 - [2026-12-14 周一](https://shaominfeng.github.io/ai-hot-daily/2026-12/ai-hot-daily-2026-12-14.html)
 - [2026-12-15 周二](https://shaominfeng.github.io/ai-hot-daily/2026-12/ai-hot-daily-2026-12-15.html)
 - [2026-12-16 周三](https://shaominfeng.github.io/ai-hot-daily/2026-12/ai-hot-daily-2026-12-16.html)
+- [2026-12-17 周四](https://shaominfeng.github.io/ai-hot-daily/2026-12/ai-hot-daily-2026-12-17.html)
 
 > 本地阅读：直接打开同目录 `ai-hot-daily-YYYY-MM-DD.html` 即可。
